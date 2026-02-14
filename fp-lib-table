@@ -1,0 +1,3 @@
+(fp_lib_table
+  (lib (name ctcss)(type KiCad)(uri ${KIPRJMOD}/ctcss.pretty)(options "")(descr ""))
+)
